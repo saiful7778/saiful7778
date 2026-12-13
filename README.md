@@ -12,7 +12,7 @@ I design and build web applications with a focus on software architecture, maint
 <br/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-saiful7778-181717?style=for-the-badge&logo=github)](https://github.com/saiful7778)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/saifulislamrafi/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Explore-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white)](https://github.com/saiful7778)
 
 </div>
@@ -31,8 +31,8 @@ I enjoy working on:
 
 - **Full-Stack Development:** Building complete web applications, from frontend experiences to backend systems.
 - **Software Architecture:** Designing modular, maintainable, and scalable application architectures.
-- **Backend Engineering:** API design, database modeling, authentication, caching, background jobs, and integrations.
-- **System Design:** Understanding data flow, component boundaries, system behavior, and engineering trade-offs.
+- **Backend Engineering:** API design, database modelling, authentication, caching, background jobs, and integrations.
+- **System Design:** Understanding data flow, component boundaries, system behaviour, and engineering trade-offs.
 - **AI Integration:** Building AI-powered features, tool integrations, and intelligent application workflows.
 
 I care about writing software that is understandable, testable, maintainable, and useful in production.
@@ -47,7 +47,7 @@ My typical approach:
 2. **Define the solution** — Translate business requirements into clear functional and technical specifications.
 3. **Design the architecture** — Establish boundaries, data models, application layers, and communication patterns.
 4. **Build incrementally** — Develop modular features with maintainability and extensibility in mind.
-5. **Validate and improve** — Test behavior, investigate bottlenecks, and improve based on actual requirements.
+5. **Validate and improve** — Test behaviour, investigate bottlenecks, and improve based on actual requirements.
 
 Some principles I value:
 
@@ -56,7 +56,7 @@ Some principles I value:
 - Dependency Injection and Inversion of Control.
 - SOLID principles and pragmatic abstraction.
 - Explicit data contracts and type safety.
-- Performance through measurement and optimization.
+- Performance through measurement and optimisation.
 - Choosing simplicity over unnecessary complexity.
 
 ## 🛠️ Technology Stack
@@ -138,13 +138,13 @@ My experience includes:
 - Implementing Model Context Protocol (MCP) to expose application functionality as tools for AI systems.
 - Exploring Retrieval-Augmented Generation (RAG), embeddings, and AI application architectures.
 
-I'm particularly interested in how AI can become a meaningful part of real-world business software rather than simply adding a chatbot to an application.
+I'm particularly interested in how AI can become a meaningful part of real-world business software, rather than simply adding a chatbot to an application.
 
-## 💡 How I Approach Software Development
+## 💡 Modelling Approach: Software optimisation
 
 I don't limit myself to a particular framework or architectural pattern.
 
-I like exploring how technologies work internally, understanding their execution flow, lifecycle management, performance characteristics, and the problems they are designed to solve.
+I like exploring how technology organisations understand their execution flow, lifecycle management, performance characteristics, and the problems they are designed to solve.
 
 I enjoy reading technical documentation, engineering articles, RFCs, and source code.
 
